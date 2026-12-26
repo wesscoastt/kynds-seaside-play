@@ -1,5 +1,5 @@
-# Kynds: Seaside
+# Kynds: Seaside (Pre-alpha 0.1)
 
 Play it in your browser: https://wesscoastt.github.io/kynds-seaside-play/
 
-An early test version, made for a PC with a keyboard and mouse.
+A pre-alpha test build: one cove to survive in, with a lot still missing. Made for a PC with a keyboard and mouse.
