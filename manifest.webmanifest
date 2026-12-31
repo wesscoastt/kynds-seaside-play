@@ -1,7 +1,7 @@
 {
   "name": "Kynds: Seaside",
   "short_name": "Kynds: Seaside",
-  "description": "Pre-alpha 0.4.1",
+  "description": "Pre-alpha 0.4.2",
   "start_url": "./",
   "display": "fullscreen",
   "orientation": "any",
