@@ -1,4 +1,4 @@
-# Kynds: Seaside (Pre-alpha 0.6.0)
+# Kynds: Seaside (Pre-alpha 0.6.1)
 
 Play it in your browser: https://wesscoastt.github.io/kynds-seaside-play/
 
