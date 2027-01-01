@@ -1,4 +1,4 @@
-const C = 'kynds-seaside-89700ca61bea', F = ["./","assets/index-C6CVFjBP.js","assets/three-DZO_SD4X.js","icon-180.png","icon-192.png","icon-512.png","index.html"];
+const C = 'kynds-seaside-61b591a71ff2', F = ["./","assets/index-CJcUXm_6.js","assets/three-D589cXVO.js","icon-180.png","icon-192.png","icon-512.png","index.html"];
 self.addEventListener('install', (e) => e.waitUntil(caches.open(C).then((c) => c.addAll(F.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', (e) => e.waitUntil(caches.keys().then((k) => Promise.all(k.filter((x) => x.startsWith('kynds-seaside-') && x !== C).map((x) => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', (e) => { const u = new URL(e.request.url); if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.includes('/api/')) return; e.respondWith(e.request.mode === 'navigate' ? fetch(e.request).catch(() => caches.match('./')) : caches.match(e.request, { ignoreSearch: true }).then((r) => r || fetch(e.request))); });
